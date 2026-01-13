@@ -59,17 +59,17 @@ Fully containerized for consistent runtime behavior
 🏗️ Project Structure
 tds-project-main/
 ├── app/
-│   ├── main.py              # FastAPI entry point
-│   ├── llm_generator.py     # LLM-based code & README generation
-│   ├── github_utils.py      # GitHub API utilities
-│   ├── notify.py            # Evaluation server notifier
-│   ├── signature.py         # Request signature validation
-│   └── __init__.py
-├── test_github.py           # GitHub integration tests
-├── requirements.txt         # Python dependencies
-├── Dockerfile               # Container configuration
-├── LICENSE                  # MIT License
-└── README.md                # Project documentation
+│ ├── main.py # FastAPI entry point
+│ ├── llm_generator.py # LLM-based code & README generation
+│ ├── github_utils.py # GitHub API utilities
+│ ├── notify.py # Evaluation server notifier
+│ ├── signature.py # Request signature validation
+│ └── init.py
+├── test_github.py # GitHub integration tests
+├── requirements.txt # Python dependencies
+├── Dockerfile # Container configuration
+├── LICENSE # MIT License
+└── README.md # Project documentation
 
 ⚙️ Tech Stack
 
